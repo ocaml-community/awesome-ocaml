@@ -644,7 +644,7 @@ With the introduction of [Effect Handlers](https://ocaml.org/manual/effects.html
   - [Syndic](https://github.com/Cumulus/Syndic) – RSS and Atom feed parsing
   - [ocaml-mustache](https://github.com/rgrinberg/ocaml-mustache) – mustache.js logic-less templates in OCaml.
   - [Melange](https://github.com/melange-re/melange) - A compiler from OCaml/Reason to JavaScript, focused on tight integration with the JS ecosystem.
-- [atdjs](https://github.com/barko/atdjs) – atd code generator (serialization) for OCaml/js_of_ocaml.
+ - [atdjs](https://github.com/barko/atdjs) – atd code generator (serialization) for OCaml/js_of_ocaml.
   - [jingoo](https://github.com/tategakibunko/jingoo) – OCaml template engine almost compatible with jinja2.
   - [dispatch](https://github.com/inhabitedtype/ocaml-dispatch) – Path-based dispatching for client- and server-side applications.
   - [Lambda Soup](https://github.com/aantron/lambda-soup) - Functional HTML scraping and manipulation with CSS selectors, à la Python's Beautiful Soup.
