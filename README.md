@@ -444,6 +444,7 @@ With the introduction of [Effect Handlers](https://ocaml.org/manual/effects.html
   - [ocurl](https://github.com/ygrek/ocurl) – OCaml bindings to libcurl.
   - [httpaf](https://github.com/inhabitedtype/httpaf) – A high performance, memory efficient, and scalable web server written in OCaml.
   - [piaf](https://github.com/anmonteiro/piaf) - Client/server library for HTTP/1.X / HTTP/2 written entirely in OCaml.
+  - [autotouch](https://github.com/Autotouch-AI/autotouch-ocaml) - Official OCaml client SDK for the [Autotouch AI](https://www.autotouch.ai) B2B sales engagement REST API.
 - [ocaml-dns](https://github.com/mirage/ocaml-dns) – A pure OCaml implementation of the DNS protocol.
 - [fluent-logger](https://github.com/fluent/fluent-logger-ocaml) – Fluentd logger for OCaml.
 - [charrua-unix](https://github.com/haesbaert/charrua-unix) - charrua-unix is a Unix DHCP daemon based on [charrua-core](https://github.com/haesbaert/charrua-core).
