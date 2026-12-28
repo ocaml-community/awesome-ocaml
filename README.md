@@ -9,6 +9,8 @@ A curated list of references to awesome OCaml tools, frameworks, libraries, and 
 
 If you're looking for comprehensive community-driven content about OCaml, visit 📚[OCamlverse](https://ocamlverse.github.io/)!
 
+To search, filter, and sort the GitHub repositories in this list, use [Browse Awesome](https://browseawesome.com/lists/awesome-ocaml/).
+
 For a quick introduction to the modern OCaml development workflow, consult the [**Up and Running with OCaml**](https://ocaml.org/learn/tutorials/up_and_running.html) tutorial.
 
 Your favorite package is not listed? Fork and [create a Pull Request](https://github.com/rizo/awesome-ocaml/edit/master/README.md) to add it!
